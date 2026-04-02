@@ -1,0 +1,14 @@
+event: message_start
+data: {"type":"message_start","message":{"id":"msg_1","model":"claude-sonnet-4-20250514","usage":{"input_tokens":12847,"cache_creation_input_tokens":0,"cache_read_input_tokens":11200}}}
+
+event: content_block_start
+data: {"type":"content_block_start"}
+
+event: content_block_delta
+data: {"type":"content_block_delta","delta":{"text":"hello"}}
+
+event: message_delta
+data: {"type":"message_delta","usage":{"output_tokens":2301},"stop_reason":"end_turn"}
+
+event: message_stop
+data: {"type":"message_stop"}

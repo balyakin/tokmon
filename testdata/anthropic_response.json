@@ -1,0 +1,13 @@
+{
+  "id": "msg_123",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-sonnet-4-20250514",
+  "usage": {
+    "input_tokens": 12847,
+    "output_tokens": 2301,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 11200
+  },
+  "stop_reason": "end_turn"
+}

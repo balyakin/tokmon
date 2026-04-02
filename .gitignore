@@ -1,0 +1,42 @@
+# Go binaries and build artifacts
+tokmon
+tokmon.exe
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.o
+
+# Go test/coverage/profiles
+*.test
+*.out
+coverage.out
+cover.out
+*.prof
+
+# Build/release folders
+dist/
+build/
+release/
+
+# Local runtime data
+*.db
+*.db-shm
+*.db-wal
+tokmon-export-*.json
+
+# Environment files
+.env
+.env.local
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Local agent/tooling config
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db

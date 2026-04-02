@@ -1,0 +1,27 @@
+version: 2
+
+builds:
+  - binary: tokmon
+    main: .
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+    ldflags:
+      - -s -w -X main.version={{.Version}}
+
+archives:
+  - formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+
+brews:
+  - repository:
+      owner: YOURNAME
+      name: homebrew-tap
+    homepage: https://github.com/YOURNAME/tokmon
+    description: See where your AI tokens actually go
